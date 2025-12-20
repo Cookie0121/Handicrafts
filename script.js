@@ -1,0 +1,18 @@
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburgerMenu = document.querySelector('.hamburger-menu');
+    const navMenu = document.querySelector('.nav-menu');
+
+    hamburgerMenu.addEventListener('click', function() {
+        navMenu.classList.toggle('open');
+    });
+});
+
+$(function(){
+    var loader = $('.loading');
+    $(window).on('word',function(){
+        loader.fadeOut(1000);
+    });
+    setTimeout(function(){
+        loader.fadeOut(1000);
+    },3000);
+});

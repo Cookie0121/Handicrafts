@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            transition: background-color 0.3s, color 0.3s;
+            text-align: center;
+           
+        }
+        .dark-mode {
+            background-color: gray;
+            color: white;
+        }
+        .toggle-button {
+            top: 10px;
+            right: 10px;
+            padding: 10px;
+            cursor: pointer;
+            background-color: #ccc;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <button class="toggle-button" onclick="toggleDarkMode()">Dark Mode</button>
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+        }
+    </script>
+</head>
+<body>
+    	
+<div class="bg_pattern Wavy"></div>
+    <div id="datetime"></div>
+
+<script>
+    function updateDateTime() {
+        const now = new Date();
+        const options = { year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' };
+        const date = now.toLocaleDateString('ja-JP', options);
+        const time = now.toLocaleTimeString('ja-JP', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+        
+        document.getElementById('datetime').innerHTML = `${date} ${time}`;
+    }
+
+    updateDateTime();
+    setInterval(updateDateTime, 1000);
+</script>
+</head>
+<body>
+    <div class="bg_pattern Boxes"></div>
+    <div class="menu-container">
+        <div class="hamburger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html" class="under">🏠ホーム</span></a></li>
+                <li><a href="contents.html" class="under">🏆作品集</a></li>
+                <li><a href="contact.html"  class="under">📧質問</a></li>
+                <li><a href="about-us.html" class="under">📋紹介</a></li>
+                <li><a href="weather.html" class="under">⛅天気</a></li>
+                <li><a href="google.html" class="under">🔍検索</a></li>
+                <li><a href="site-map.html" class="under">💁案内</a></li>
+            </ul>
+        </nav>
+    </div>
+    <script src="script.js"></script>
+
+     <!--ヘッダー-->
+     <header>
+        <nav>
+           <ul class="menu">
+            <li><b><a href="index.html">ホーム</a></b></li>
+            <li><b><a href="contents.html">作品集</a></b></li>
+            <li><b><a href="contact.html">質問</a></b></li>
+            <li><b><a href="about-us.html">紹介</a></b></li>
+            <li><b><a href="weather.html">天気</a></b></li>
+            <li><b><a href="google.html">検索</a></b></li>
+            <li><b><a href="site-map.html">案内</a></b></li>
+           </ul> 
+        </nav>
+    </header>
+    <header>
+        <h1 class="title"><marquee behavior="alternate">手芸作品集</marquee></h1>
+    </header>
+    <div class="flex">
+        <section class="box">
+            <h1>プーさん</h1>
+            <figure>
+                <a href="https://f.yourl.jp/9df0608e/"><img src="images/pooh.jpg"></a>
+                <figcaption>
+                    プーさんが、花束を抱きしめている絵柄のキーホルダーです!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>アンティーク</h1>
+            <figure>
+                <a href="https://f.yourl.jp/524a7a57/"><img src="images/antique.jpg"></a>
+                <figcaption>
+                    エッフェル塔、カメラ、時計、鍵です!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>アニマル</h1>
+            <figure>
+                <a href="https://f.yourl.jp/a028192b/"><img src="images/animal.jpg"></a>
+                <figcaption>
+                    イルカ、うさぎ(不思議の国のアリス)、亀です!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>サマー</h1>
+            <figure>
+                <a href="https://f.yourl.jp/aecc1242/"><img src="images/summer.jpg"></a>
+                <figcaption>
+                    貝殻やオレンジで、爽快な夏の海を表現したものです!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>ウィンター</h1>
+            <figure>
+                <a href="https://f.yourl.jp/c1477722/"><img src="images/winter.jpg"></a>
+                <figcaption>
+                    雪だるま、雪の結晶で幻想的な冬を表現したものです!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>モンスターズインク</h1>
+            <figure>
+                <a href="https://f.yourl.jp/41463901/"><img src="images/pixar.jpg"></a>
+                <figcaption>
+                    モンスターズインクの楽しい雰囲気を表現したものです!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>ドーナツ</h1>
+            <figure>
+                <a href="https://f.yourl.jp/05b0cf7b/"><img src="images/donuts.jpg"></a>
+                <figcaption>
+                    はちみつ・チョコ味のポンデリング、オールドファッション、フレンチクルーラーです!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>水族館</h1>
+            <figure>
+                <a href="https://f.yourl.jp/500226db/"><img src="images/aquarium.jpg"></a>
+                <figcaption>
+                    八景島シーパラダイスで、作成したネームキーホルダーです!</figcaption>
+            </figure>
+        </section>
+        <section class="box">
+            <h1>海</h1>
+            <figure>
+                <a href="https://f.yourl.jp/ed91bc88/"><img src="images/kai.jpg"></a>
+                <figcaption>
+                    湘南の砂浜にある貝殻で、作成したブレスレットです!</figcaption>
+            </figure>
+        </section>
+        <!--フッター-->
+    <footer>
+        <small>
+            &copy; 2024－2025 <a href="mailto:s2314105@st.sagami-wu.ac.jp">米 陽菜乃</a>
+        </small>
+        <a href="#" id="page-top">TOP</a>
+    </footer>
+    </div>
+</div>
+</body>
+</html>

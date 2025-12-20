@@ -1,0 +1,650 @@
+@charset "utf-8";
+
+/* ナビゲーション */
+.menu{
+    display: flex;
+    padding: 0;
+    background-color: #f5f0e6;
+}
+.menu > li{
+    flex: 1;
+    list-style: none;
+    text-align: center;
+    border: 3px double #a07b5c;
+}
+.menu a{
+    text-decoration: none;
+}
+/* キービジュアル */
+.keyVisual{
+    max-width: 100%;
+    min-height: 100vh;
+    background: url("images/animal.jpg");
+    background-size: cover;
+    background-position: center bottom;
+    background-color:rgba(255,255,255,0.8);
+    background-blend-mode:lighten;
+}
+
+.keyVisual > h1{
+    color: goldenrod;
+    text-align: center;
+    position: relative;
+    top: 5rem;
+    padding: 0.2rem 0.2rem calc(0.2rem + 10px);
+    border: 2px solid #000;
+}
+
+.keyVisual > h1:after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    content: '';
+    border-top: 2px solid #000;
+    background-image: -webkit-repeating-linear-gradient(135deg, #000, #000 1px, transparent 2px, transparent 5px);
+    background-image: repeating-linear-gradient(-45deg, #000, #000 1px, transparent 2px, transparent 5px);
+    background-size: 7px 7px;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    
+    
+  }
+
+.keyVisual > p{
+    color: darkorange;
+    text-align: center;
+    position: relative;
+    top: 5rem;
+    line-height: 35px;
+    font-weight: bold;
+    background-color:rgba(255,255,255,0.8);
+}
+/* コンテンツ */
+section{
+    max-width: 50vw;
+    margin: 4rem auto;
+    text-align: center;
+}
+
+h2{
+    
+    font-size: 30px;
+    
+}
+
+.wrapper img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+  border-radius:15px;
+  
+}   
+
+.wrapper{
+    display: flex;
+    
+}
+ 
+.wrapper > p{
+    text-align: left;
+    flex: 1;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.5); /* 白色で50%の透明度 */
+    padding: 10px; /* テキストの周りに余白を追加 */
+    border-radius:15px;
+}
+.wrapper a{
+    text-decoration: none;
+}
+.wrapper2{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.wrapper2 > p{
+    text-align: left;
+    flex: 1;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.5); /* 白色で50%の透明度 */
+    padding: 10px; /* テキストの周りに余白を追加 */
+    border-radius:15px;
+}
+.wrapper2 a{
+    text-decoration: none;
+}
+
+.wrapper2 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+  border-radius:15px;
+}  
+/* フッター */
+footer{
+    text-align: center;
+    font-weight: bold;
+}
+footer a{
+    text-decoration: none;
+}
+
+.bg_pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 250vh;
+    background-color: #ffe9a7;
+    opacity: 0.4;
+    z-index: -1;
+  }
+  .Boxes {
+    background-image:  linear-gradient(#ffc107 2px, transparent 2px), linear-gradient(to right, #ffc107 2px, #ffe9a7 2px);
+    background-size: 40px 40px;
+  }
+
+
+  /* フォーム全体のスタイル */
+  .wpcf7-form {
+    background-color: #f5f0e6;
+    border: 10px solid #d3c0a6;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    font-family: 'Courier New', Courier, monospace;
+    }
+    
+    /* 入力フィールドのスタイル */
+    .wpcf7-form .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    }
+    
+    .wpcf7-form input[type="text"],
+    .wpcf7-form input[type="email"],
+    .wpcf7-form input[type="tel"],
+    .wpcf7-form input[type="office"],
+    .wpcf7-form input[type="file"],
+    .wpcf7-form textarea,
+    .wpcf7-form input[type="message"] {
+    width: 100%;
+    
+    padding: 14px;
+    border: 3px solid #bfa888;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    }
+    
+    /* フォーカス時のスタイル */
+    .wpcf7-form input[type="text"]:focus,
+    .wpcf7-form input[type="email"]:focus,
+    .wpcf7-form input[type="tel"]:focus,
+    .wpcf7-form input[type="office"]:focus,
+    .wpcf7-form input[type="file"]:focus,
+    .wpcf7-form textarea:focus,
+    .wpcf7-form input[type="message"]:focus {
+    border-color: #a07b5c;
+    box-shadow: 0 0 5px rgba(160,123,92,0.2);
+    }
+    
+    /* 送信ボタンのスタイル */
+    .wpcf7-form input[type="submit"] {
+    background-color: #8B5E3C;
+    color: #FFFFFF;
+    font-family: 'Georgia', serif;
+    font-size: 17px;
+    padding: 14px 40px;
+    border-radius: 30px;
+    border: 2px solid #70533A;
+    transition: background-color 0.3s ease;
+    }
+    
+    .wpcf7-form input[type="submit"]:hover {
+    background-color: #70533A;
+    }
+
+    .site-map {
+        list-style: none;
+        padding: 0;
+        display: grid;
+        text-align: center;
+       justify-content: center;
+      }
+      .site-map li {
+        background: #f5f0e6;
+        border-bottom: 2px solid #ededed;
+        border-left: 12px solid #d3c0a6;
+        margin-bottom: 15px;
+        padding: .5em;
+        display: inline-block; 
+      }
+      .site-map a{
+        text-decoration: none;
+     }
+
+.flex {
+    /* 子要素を横に並べる / display: flex; / 中の子要素の幅で親要素の幅に均等に余白を入れ広げる */
+    justify-content: space-between;
+    margin-bottom: 0.5em;
+    flex-wrap: wrap;
+    row-gap: 0.5em;
+}
+
+*{
+margin:0;
+}
+
+aricle,section,
+figure,figcaption{
+display: block;
+}
+
+body{
+font-size:1em;
+line-height: 1.7;
+font-family: 'Noto Sans JP', sans-serif;
+}
+
+
+
+.title {
+color: chocolate;
+text-align: center;
+padding:5em 0 ;
+font-family: 'Oswald', sans-serif;
+font-size:2em;
+}
+
+.title{
+    background: #f8f0d7;
+    border-left: 5px dotted rgba(0,0,0,.1);
+    box-shadow: 0 0 0 5 #f8f0d7;
+    padding: 0.1em;
+    margin: 0.1em 5px;
+    
+}
+
+.title p{
+    margin: 0;
+    padding: 0;
+}
+
+.flex{
+display: flex;
+justify-content: space-between;
+margin-bottom: 2em;
+}
+
+section.box{
+margin: 5px;
+color: darkcyan;
+font-size: 12px;
+width:30%;
+text-align: center;
+background-color: rgba(255,255,255,0.8);
+border:5px solid tan;
+border-top-right-radius: 20px;
+border-bottom-left-radius: 20px;
+padding:0.5em;
+box-sizing: content-box;
+}
+
+section.box h1{
+margin-bottom: 1rem;
+border-bottom: solid 3px darkseagreen;
+display: inline-block;
+}
+
+section.box figure a{
+transition: 2s;
+}
+
+section.box figure a:hover{
+opacity: 0.5;
+}
+
+section.box figure img{
+
+width: 60%;
+height: auto;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+-ms-filter: contrast(120%);
+filter: contrast(120%);
+}
+
+section.box figcaption{
+color: lightcoral;
+font-size: 15px;
+font-weight: bold;
+text-align: left;
+text-align: justify;
+}
+
+.box{
+margin: 0.2px;
+}
+
+            * {
+                margin: 2px;
+                padding: 2px;
+                box-sizing: border-box;
+                
+            }
+
+            .wrap {
+                padding: 3px 0 64px;
+                
+            }
+
+            .content {
+                width: 100%;
+                max-width: 600px;
+                margin: 0 auto;
+                padding: 16px;
+                background-color: #f5f0e6;
+                text-align: center;
+                
+            }
+
+            .content img{
+                border-radius:50%;
+                border:double 5px gray;
+            }
+
+            .heading-lv1 {
+                font-size: 32px;
+                font-style: italic;
+            }
+
+            .heading-lv2 {
+                font-size: 24px;
+                
+            }
+
+            .heading-lv3 {
+                font-size: 20px;
+            }
+
+            .heading-lv4 {
+                font-size: 20px;
+            }
+
+            .heading-margin {
+                margin-top: 10px;
+                text-align: center;
+            }
+
+            .text {
+                margin: 16px 0 0;
+                font-size: 16px;
+                line-height: 1.5;
+               
+            }
+            .text-center a{
+                text-decoration: none;
+            }
+
+            .text-center {
+                text-align: center;
+                font-weight: bold;
+            }
+
+            a {
+                color: #3F82A8;
+            }
+
+            a:hover {
+                text-decoration: none;
+                
+            }
+        
+
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+            }
+            
+            .menu-container {
+                position: relative;
+            }
+            
+            .hamburger-menu {
+                width: 30px;
+                height: 21px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                cursor: pointer;
+                margin: 20px;
+                transition: transform 0.3s ease;
+            }
+            
+            .hamburger-menu span {
+                display: block;
+                height: 3px;
+                background-color: #333;
+                transition: all 0.3s ease;
+            }
+            
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                background-color: grey;
+                text-align: center;
+                z-index: 100 !important;
+            }
+            
+            .nav-menu ul {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+            }
+            
+            .nav-menu li {
+                padding: 10px 0;
+            }
+            
+            .nav-menu a {
+                color: white;
+                text-decoration: none;
+                font-size: 18px;
+            }
+            
+            .nav-menu a:hover {
+                color: #ddd;
+            }
+            
+            /* メニューが開いた時のバツマークスタイル */
+            .hamburger-menu.open span:nth-child(1) {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+            
+            .hamburger-menu.open span:nth-child(2) {
+                opacity: 0;
+            }
+            
+            .hamburger-menu.open span:nth-child(3) {
+                transform: rotate(-45deg) translate(5px, -5px);
+            }
+            
+            .nav-menu.open {
+                display: block;
+            }
+            @keyframes back {
+                0% {
+                  background-position: left 30% bottom 22px, left 0px bottom 0px, left 0px bottom 22px, left 0px bottom 0px;
+                }
+                50% {
+                  background-position: left 50% bottom 22px, left -816px bottom 0px, left -508px bottom 22px, left -256px bottom 0px;
+                }
+                100% {
+                  background-position: left 30% bottom 22px, left -1632px bottom 0px, left -1016px bottom 22px, left -512px bottom 0px;
+                }
+              }
+            #datetime {
+                color: #000;
+                position: fixed;
+                top: 10px;
+                right: 10px;
+                background-color: rgba(255, 255, 255, 0.8);
+                border: 1px solid #ccc;
+                padding: 10px;
+                border-radius: 5px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+
+            /***追従するトップへ戻るボタン***/
+#page-top {
+    position: fixed;
+    right: 5px;
+    bottom: 20px;
+    height: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transform: rotate(90deg);
+    font-size: 90%;
+    line-height: 1.5rem;
+    color: #737373;
+    padding: 0 0 0 35px;
+    border-top: solid 1px;
+}
+#page-top::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: -1px;
+    left: 0px;
+    width: 15px;
+    border-top: solid 1px;
+    transform: rotate(35deg);
+    transform-origin: left top;
+}
+/***トップへ戻るボタンここまで***/
+
+/* リンクのデフォルトスタイルを無効化し、下線を追加する */
+.under {
+    display: inline-block; /* これがないとリンク範囲が全幅になる */
+    
+    position: relative; /* 相対位置指定 */
+    text-decoration: none; /* デフォルトのテキストの下線を消す */
+  }
+  /* 下線のスタイル */
+  .under::after {
+    background-color: white; /* 下線の色 */
+    bottom: 1px; /* 要素の下端からの距離 */
+    content: ""; /* 要素に内容を追加 */
+    height: 2px; /* 下線の高さ */
+    left: 0; /* 要素の左端からの距離 */
+    position: absolute; /* 絶対位置指定 */
+    transform: scale(0, 1); /* 下線を横方向に0倍、縦方向に1倍に変形（非表示） */
+    transform-origin: left top; /* 変形の原点を左上に指定 */
+    transition: transform .3s; /* 変形をアニメーション化 */
+    width: 100%; /* 要素の幅 */
+  }
+  /* リンクにホバーした際の下線の表示 */
+  .under:hover::after {
+    transform: scale(1, 1); /* 下線を横方向に1倍、縦方向に1倍に変形（表示） */
+  }
+
+  .shake-up {
+    animation: shake-up 3s infinite ease-in-out;
+}
+@keyframes shake-up {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(15px);
+    }
+}
+
+.weather{
+    display: grid;justify-content: center;align-items: center;
+    row-gap: 20px;
+}
+
+.calender{
+    text-align: center;
+}
+
+.search-container{
+    margin: 0 auto;
+  }
+
+  input[type='file'] {
+    color: rgb(31, 41, 55);
+    cursor: pointer;
+    border: 1px solid rgb(191, 194, 199);
+    border-radius: 0.375rem;
+    padding-right: 0.5rem;
+    width: 24rem;
+  }
+  
+  ::file-selector-button,
+  ::-webkit-file-upload-button {
+    background-color: rgb(209, 213, 219);
+    color: rgb(31, 41, 55);
+    border: none;
+    cursor: pointer;
+    border-right: 1px solid rgb(191, 194, 199);
+    padding: 0.25rem 1rem;
+    margin-right: 1rem;
+  }
+
+  .toi{
+    
+    text-align: left;
+  }
+  .abc{
+    
+    text-align: left;
+  }
+
+ 
+.loading {
+  content: '';
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 1000;
+  background: #000;
+  height: 100vh;
+}
+
+.loading div {
+  top: 50%;
+  left: 50%;  
+  transform: translate(-50%, -50%);
+  position: absolute;
+}
+
+.loading p {
+  color: #fff;
+  font-size: 50px;
+  font-family: 'Concert One', cursive;
+  animation: open .7s linear;
+}
+
+@keyframes open{
+	0% {
+		opacity: 0;
+		transform: scaleY(8) scaleX(8);
+	}
+	70% {
+		opacity: 1;
+		transform: scaleY(1) scaleX(1);
+	}
+}
